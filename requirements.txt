@@ -5,6 +5,7 @@ sqlalchemy==2.0.35
 pydantic==2.9.2
 jinja2==3.1.4
 python-multipart==0.0.9
+python-dotenv==1.2.3
 
 # QA / Testing
 pytest==8.3.3
